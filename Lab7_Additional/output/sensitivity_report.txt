@@ -1,0 +1,17 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+Student: Cardenas
+Student ID: TUPM-26-1258
+Random Seed: 261258
+Verification Value: 200
+Selected Features: Feature_547, Feature_550, Feature_444, Feature_082, Feature_108
+Bootstrap Repetitions: 280
+Largest Change in Mean Difference: Feature_550 (0.1914)
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Reproducibility Verified: True
+
+Interpretation Notes:
+- Available-case and median-imputed results can differ because imputation pulls missing values toward the full-dataset median.
+- A confidence interval containing zero means the observed Fail-Pass difference is not stable under resampling.
+- Rankings use raw mean differences, so features with larger measurement scales can rank higher.
+- Group differences do not establish failure causes.
